@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff6b6b"/>
+      <stop offset="55%" stop-color="#ff9f43"/>
+      <stop offset="100%" stop-color="#feca57"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c47b47"/>
+      <stop offset="100%" stop-color="#8b4d26"/>
+    </linearGradient>
+    <linearGradient id="beanie" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3c4048"/>
+      <stop offset="50%" stop-color="#22252a"/>
+      <stop offset="100%" stop-color="#141619"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5cba7"/>
+      <stop offset="100%" stop-color="#e3ab82"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed app background (iOS/Android apply their own squircle mask) -->
+  <rect width="512" height="512" fill="url(#bg)"/>
+
+  <!-- Subtle festive sparkles -->
+  <circle cx="78" cy="96" r="10" fill="#fff" opacity="0.45"/>
+  <circle cx="436" cy="110" r="8" fill="#fff" opacity="0.45"/>
+  <circle cx="418" cy="154" r="5" fill="#fff" opacity="0.35"/>
+
+  <!-- Jacket collar & shoulders -->
+  <path d="M 92 512 C 110 420, 165 385, 256 385 C 350 385, 415 415, 438 512 Z" fill="#1d2025"/>
+  <path d="M 355 400 L 442 440 L 420 512 L 330 475 Z" fill="#2c3038"/>
+
+  <!-- Flowing ginger/light-brown hair behind face -->
+  <path d="M 135 245 C 108 320, 92 425, 90 512 L 210 512 C 205 440, 212 375, 222 335 Z" fill="url(#hair)"/>
+  <path d="M 358 280 C 378 350, 382 435, 378 512 L 325 512 C 325 445, 330 370, 330 315 Z" fill="#9c592e"/>
+
+  <!-- Neck -->
+  <path d="M 218 355 L 218 430 C 218 452, 295 452, 300 420 L 300 355 Z" fill="#dba076"/>
+
+  <!-- Ear -->
+  <ellipse cx="164" cy="272" rx="22" ry="34" transform="rotate(-10 164 272)" fill="#e8b288" stroke="#c88d63" stroke-width="4"/>
+  <path d="M 162 256 C 154 265, 155 282, 166 286" fill="none" stroke="#c88d63" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Face (slightly turned 3/4 right like the photo) -->
+  <path d="M 172 190
+           C 172 140, 356 140, 368 205
+           C 380 272, 362 342, 326 376
+           C 295 404, 240 404, 206 372
+           C 180 346, 170 302, 172 250 Z"
+        fill="url(#skin)"/>
+
+  <!-- Cheek warm blush -->
+  <ellipse cx="238" cy="296" rx="28" ry="15" fill="#e58e73" opacity="0.25"/>
+  <ellipse cx="342" cy="285" rx="20" ry="12" fill="#e58e73" opacity="0.25"/>
+
+  <!-- Left eye (viewer left, larger in 3/4 view, looking slightly up-right) -->
+  <path d="M 212 222 C 232 206, 266 206, 282 222 C 266 234, 232 234, 212 222 Z" fill="#fff"/>
+  <circle cx="255" cy="219" r="12" fill="#4a2e1d"/>
+  <circle cx="257" cy="218" r="6" fill="#17100c"/>
+  <circle cx="261" cy="214" r="3" fill="#fff"/>
+  <path d="M 209 221 C 230 202, 268 203, 285 221" fill="none" stroke="#2c1d14" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Right eye (viewer right, looking slightly up-right) -->
+  <path d="M 308 220 C 324 207, 349 208, 361 221 C 348 232, 323 232, 308 220 Z" fill="#fff"/>
+  <circle cx="340" cy="218" r="10.5" fill="#4a2e1d"/>
+  <circle cx="342" cy="217" r="5.5" fill="#17100c"/>
+  <circle cx="345" cy="214" r="2.5" fill="#fff"/>
+  <path d="M 306 219 C 322 204, 350 205, 363 220" fill="none" stroke="#2c1d14" stroke-width="5.5" stroke-linecap="round"/>
+
+  <!-- Eyebrows -->
+  <path d="M 206 196 C 228 183, 265 184, 286 196" fill="none" stroke="#6d472e" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 310 196 C 327 185, 349 187, 364 198" fill="none" stroke="#6d472e" stroke-width="7.5" stroke-linecap="round"/>
+
+  <!-- Nose -->
+  <path d="M 298 226 C 306 250, 316 266, 312 276 C 307 284, 293 284, 285 279"
+        fill="none" stroke="#c98d64" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Lips (slightly parted like photo) -->
+  <path d="M 258 320 C 274 311, 290 315, 298 313 C 308 311, 320 314, 330 321 C 316 325, 274 325, 258 320 Z" fill="#c97468"/>
+  <path d="M 263 324 C 282 339, 312 339, 326 324 C 310 327, 278 327, 263 324 Z" fill="#d98579"/>
+  <path d="M 278 323 L 310 323" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- Signature black beanie / bonnet -->
+  <path d="M 136 254
+           C 118 190, 146 92, 240 76
+           C 322 62, 376 118, 376 198
+           C 340 162, 240 156, 174 205
+           C 158 218, 148 238, 136 254 Z"
+        fill="url(#beanie)"/>
+  <!-- Beanie folded rim -->
+  <path d="M 142 238 C 175 182, 280 150, 374 188 C 374 172, 368 158, 358 148 C 272 118, 170 152, 136 218 Z"
+        fill="#2d3138" opacity="0.85"/>
+
+  <!-- Signature gold spiky hoop earring -->
+  <g stroke="#f6c445" fill="none">
+    <ellipse cx="176" cy="316" rx="14" ry="26" stroke-width="7"/>
+    <circle cx="163" cy="296" r="3.5" fill="#ffe17d" stroke="none"/>
+    <circle cx="160" cy="312" r="3.5" fill="#ffe17d" stroke="none"/>
+    <circle cx="163" cy="328" r="3.5" fill="#ffe17d" stroke="none"/>
+    <circle cx="174" cy="342" r="3.5" fill="#ffe17d" stroke="none"/>
+    <circle cx="187" cy="330" r="3.5" fill="#ffe17d" stroke="none"/>
+    <circle cx="189" cy="312" r="3.5" fill="#ffe17d" stroke="none"/>
+  </g>
+  <!-- Small upper ear stud -->
+  <circle cx="166" cy="285" r="4" fill="#fff5cc"/>
+
+  <!-- Hair strands over left shoulder -->
+  <path d="M 155 318 C 142 380, 136 445, 140 512" fill="none" stroke="#d89259" stroke-width="7" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 185 338 C 178 395, 176 450, 180 512" fill="none" stroke="#b36b38" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Festive "30" badge in bottom right -->
+  <g transform="translate(414, 414)">
+    <circle cx="0" cy="0" r="64" fill="#181a20" stroke="#ffe066" stroke-width="7"/>
+    <text x="0" y="21" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="60" fill="#ffe066">30</text>
+  </g>
+</svg>

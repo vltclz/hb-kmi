@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>HB Kmi — 30 ans</title>
+  <meta name="theme-color" content="#0f1117">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="HB Kmi">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/Sortable.min.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <!-- PIN Lock Screen -->
+  <div id="pin-screen" class="pin-screen hidden">
+    <div class="pin-card">
+      <img src="/icon.svg" alt="Camille 30 ans" class="pin-logo">
+      <h1>HB Kmi · 30 ans</h1>
+      <p class="muted">Accès arbitres (Valentin &amp; Gautier)</p>
+      <div class="pin-dots" id="pin-dots">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <div id="pin-error" class="pin-error"></div>
+      <div class="pin-pad" id="pin-pad">
+        <button data-digit="1">1</button>
+        <button data-digit="2">2</button>
+        <button data-digit="3">3</button>
+        <button data-digit="4">4</button>
+        <button data-digit="5">5</button>
+        <button data-digit="6">6</button>
+        <button data-digit="7">7</button>
+        <button data-digit="8">8</button>
+        <button data-digit="9">9</button>
+        <button data-action="clear" class="pin-fn">C</button>
+        <button data-digit="0">0</button>
+        <button data-action="back" class="pin-fn">⌫</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main App Shell -->
+  <div id="app-shell" class="app-shell hidden">
+    <header class="topbar" id="topbar">
+      <div class="topbar-left">
+        <img src="/icon.svg" alt="HB Kmi" class="topbar-logo">
+        <span class="topbar-title">HB Kmi <small>30 ans</small></span>
+      </div>
+      <div class="topbar-right">
+        <button id="btn-refresh" class="icon-btn" title="Rafraîchir">↻</button>
+        <button id="btn-logout" class="icon-btn" title="Verrouiller">🔒</button>
+      </div>
+    </header>
+
+    <main class="content" id="main-content">
+      <section id="tab-hitster" class="tab-panel"></section>
+      <section id="tab-pc" class="tab-panel hidden"></section>
+      <section id="tab-kahoot" class="tab-panel hidden"></section>
+      <section id="tab-chaise" class="tab-panel hidden"></section>
+      <section id="tab-bonus" class="tab-panel hidden"></section>
+      <section id="tab-leaderboard" class="tab-panel hidden"></section>
+    </main>
+
+    <nav class="tabbar" id="tabbar">
+      <button class="tab-btn active" data-tab="hitster">
+        <span class="tab-ico">🎵</span>
+        <span>Hitster</span>
+      </button>
+      <button class="tab-btn" data-tab="pc">
+        <span class="tab-ico">🤝</span>
+        <span>Pts Com.</span>
+      </button>
+      <button class="tab-btn" data-tab="kahoot">
+        <span class="tab-ico">⚡</span>
+        <span>Kahoot</span>
+      </button>
+      <button class="tab-btn" data-tab="chaise">
+        <span class="tab-ico">🪑</span>
+        <span>Chaise</span>
+      </button>
+      <button class="tab-btn" data-tab="bonus">
+        <span class="tab-ico">🎯</span>
+        <span>Bonus</span>
+      </button>
+      <button class="tab-btn" data-tab="leaderboard">
+        <span class="tab-ico">🏆</span>
+        <span>Top</span>
+      </button>
+    </nav>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+</body>
+</html>
